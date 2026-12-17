@@ -1,0 +1,10 @@
+{
+  "monthly_revenue": 120000,
+  "monthly_costs": 96000,
+  "receivables_days": 52,
+  "payables_days": 28,
+  "inventory_days": 35,
+  "late_rate": 0.18,
+  "top_client_share": 0.42,
+  "fixed_cost_share": 0.61
+}
