@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#04141c"/>
+<text x="40" y="48" font-size="28" fill="#ffffff">ARA 1256 - cash leaks (demo)</text>
+<text x="40" y="100" font-size="17" fill="#c7d2e0">leak_gap</text><rect x="260" y="80" width="480" height="28" rx="9" fill="#22d3ee"/><text x="755" y="100" font-size="17" fill="#ffffff">236000</text>
+<text x="40" y="158" font-size="17" fill="#c7d2e0">leak_receivables</text><rect x="260" y="138" width="178" height="28" rx="9" fill="#22d3ee"/><text x="453" y="158" font-size="17" fill="#ffffff">88000</text>
+<text x="40" y="216" font-size="17" fill="#c7d2e0">leak_late</text><rect x="260" y="196" width="43" height="28" rx="9" fill="#22d3ee"/><text x="318" y="216" font-size="17" fill="#ffffff">21600</text>
+<text x="40" y="274" font-size="17" fill="#c7d2e0">leak_concentration</text><rect x="260" y="254" width="41" height="28" rx="9" fill="#22d3ee"/><text x="316" y="274" font-size="17" fill="#ffffff">20400</text>
+<text x="40" y="332" font-size="17" fill="#c7d2e0">leak_fixed</text><rect x="260" y="312" width="21" height="28" rx="9" fill="#22d3ee"/><text x="296" y="332" font-size="17" fill="#ffffff">10560</text>
+</svg>
